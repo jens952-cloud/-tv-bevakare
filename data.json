@@ -507,17 +507,6 @@
   },
   {
     "source": "pricerunner",
-    "model": "TCL 55 Inch 4K Viewable LED TV",
-    "size": 55,
-    "price": 5127,
-    "all_time_low": 5000,
-    "previous_price": 5451,
-    "drop_percent": 5.9,
-    "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
-    "checked_at": "2026-12-02T10:20:54.859956+00:00"
-  },
-  {
-    "source": "pricerunner",
     "model": "-45%",
     "size": 55,
     "price": 7990,
@@ -529,6 +518,28 @@
   },
   {
     "source": "pricerunner",
+    "model": "TCL 55 Inch 4K Viewable LED TV",
+    "size": 55,
+    "price": 5250,
+    "all_time_low": 5000,
+    "previous_price": 5127,
+    "drop_percent": -2.4,
+    "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
+    "checked_at": "2026-12-03T14:41:57.522562+00:00"
+  },
+  {
+    "source": "pricerunner",
+    "model": "-20%",
+    "size": 55,
+    "price": 7990,
+    "all_time_low": 7990,
+    "previous_price": null,
+    "drop_percent": null,
+    "url": "https://www.pricerunner.se/pl/2-3489602508/TV/TCL-55-55A400U-priser",
+    "checked_at": "2026-12-03T14:41:57.523758+00:00"
+  },
+  {
+    "source": "pricerunner",
     "model": "TCL 55 A400 Pro 4K QD Mini-LED TV",
     "size": null,
     "price": 8536,
@@ -536,7 +547,7 @@
     "previous_price": 8536,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3489138046/TV/TCL-55a400-Pro-Qd-Mini-Led-Tv-priser",
-    "checked_at": "2026-12-02T10:20:54.864196+00:00"
+    "checked_at": "2026-12-03T14:41:57.524681+00:00"
   },
   {
     "source": "pricerunner",
@@ -544,9 +555,9 @@
     "size": 55,
     "price": 5990,
     "all_time_low": 5990,
-    "previous_price": null,
-    "drop_percent": null,
+    "previous_price": 5990,
+    "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3412290853/TV/TCL-55-T8C-4K-QLED-Google-TV-priser",
-    "checked_at": "2026-12-02T10:20:54.865052+00:00"
+    "checked_at": "2026-12-03T14:41:57.525462+00:00"
   }
 ]
