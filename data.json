@@ -531,12 +531,12 @@
     "source": "pricerunner",
     "model": "TCL 55 Inch 4K Viewable LED TV",
     "size": 55,
-    "price": 5451,
+    "price": 5298,
     "all_time_low": 5000,
     "previous_price": 5451,
-    "drop_percent": 0.0,
+    "drop_percent": 2.8,
     "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
-    "checked_at": "2026-12-11T01:23:19.622411+00:00"
+    "checked_at": "2026-12-11T17:46:20.218847+00:00"
   },
   {
     "source": "pricerunner",
@@ -547,7 +547,7 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3489602508/TV/TCL-55-55A400U-priser",
-    "checked_at": "2026-12-11T01:23:19.623248+00:00"
+    "checked_at": "2026-12-11T17:46:20.302846+00:00"
   },
   {
     "source": "pricerunner",
@@ -558,7 +558,7 @@
     "previous_price": 5990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3331435698/TV/TCL-55A300W-priser",
-    "checked_at": "2026-12-11T01:23:19.624046+00:00"
+    "checked_at": "2026-12-11T17:46:20.303757+00:00"
   },
   {
     "source": "pricerunner",
@@ -569,6 +569,6 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3412290853/TV/TCL-55-T8C-4K-QLED-Google-TV-priser",
-    "checked_at": "2026-12-11T01:23:19.624738+00:00"
+    "checked_at": "2026-12-11T17:46:20.304898+00:00"
   }
 ]
