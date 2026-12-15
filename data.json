@@ -353,17 +353,6 @@
   },
   {
     "source": "pricerunner",
-    "model": "Trendande",
-    "size": null,
-    "price": 6990,
-    "all_time_low": 5144,
-    "previous_price": 6990,
-    "drop_percent": 0.0,
-    "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
-    "checked_at": "2026-11-28T23:36:47.108275+00:00"
-  },
-  {
-    "source": "pricerunner",
     "model": "BF -47%",
     "size": 55,
     "price": 7990,
@@ -427,17 +416,6 @@
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3489602508/TV/TCL-55-55A400U-priser",
     "checked_at": "2026-11-30T20:55:29.783804+00:00"
-  },
-  {
-    "source": "pricerunner",
-    "model": "TCL 55P8L 55-inch QD-Mini LED TV",
-    "size": null,
-    "price": 6990,
-    "all_time_low": 6990,
-    "previous_price": 6990,
-    "drop_percent": 0.0,
-    "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
-    "checked_at": "2026-11-30T20:55:29.786472+00:00"
   },
   {
     "source": "pricerunner",
@@ -562,6 +540,17 @@
   },
   {
     "source": "pricerunner",
+    "model": "Trendande",
+    "size": 55,
+    "price": 5990,
+    "all_time_low": 5144,
+    "previous_price": 7990,
+    "drop_percent": 25.0,
+    "url": "https://www.pricerunner.se/pl/2-3331435698/TV/TCL-55A300W-priser",
+    "checked_at": "2026-12-15T04:38:34.315251+00:00"
+  },
+  {
+    "source": "pricerunner",
     "model": "TCL 55 T8C 4K QLED Google TV",
     "size": 55,
     "price": 7990,
@@ -569,6 +558,17 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3412290853/TV/TCL-55-T8C-4K-QLED-Google-TV-priser",
-    "checked_at": "2026-12-13T15:41:46.354173+00:00"
+    "checked_at": "2026-12-15T04:38:34.316067+00:00"
+  },
+  {
+    "source": "pricerunner",
+    "model": "TCL 55P8L 55-inch QD-Mini LED TV",
+    "size": null,
+    "price": 7526,
+    "all_time_low": 6990,
+    "previous_price": 6990,
+    "drop_percent": -7.7,
+    "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
+    "checked_at": "2026-12-15T04:38:34.317014+00:00"
   }
 ]
