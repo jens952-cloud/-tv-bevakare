@@ -533,10 +533,10 @@
     "size": 55,
     "price": 7990,
     "all_time_low": 5144,
-    "previous_price": 5329,
+    "previous_price": 5331,
     "drop_percent": -49.9,
     "url": "https://www.pricerunner.se/pl/2-3489602508/TV/TCL-55-55A400U-priser",
-    "checked_at": "2026-12-17T04:59:36.755305+00:00"
+    "checked_at": "2026-12-17T12:34:52.396145+00:00"
   },
   {
     "source": "pricerunner",
@@ -547,7 +547,7 @@
     "previous_price": 5990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3331435698/TV/TCL-55A300W-priser",
-    "checked_at": "2026-12-17T04:59:36.756111+00:00"
+    "checked_at": "2026-12-17T12:34:52.400049+00:00"
   },
   {
     "source": "pricerunner",
@@ -558,17 +558,17 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3412290853/TV/TCL-55-T8C-4K-QLED-Google-TV-priser",
-    "checked_at": "2026-12-17T04:59:36.756858+00:00"
+    "checked_at": "2026-12-17T12:34:52.400951+00:00"
   },
   {
     "source": "pricerunner",
     "model": "TCL 55P8L 55-inch QD-Mini LED TV",
     "size": null,
-    "price": 8628,
+    "price": 7803,
     "all_time_low": 6990,
     "previous_price": 8628,
-    "drop_percent": 0.0,
+    "drop_percent": 9.6,
     "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
-    "checked_at": "2026-12-17T04:59:36.757567+00:00"
+    "checked_at": "2026-12-17T12:34:52.401822+00:00"
   }
 ]
