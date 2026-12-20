@@ -507,17 +507,6 @@
   },
   {
     "source": "pricerunner",
-    "model": "TCL 55 Inch 4K Viewable LED TV",
-    "size": 55,
-    "price": 5286,
-    "all_time_low": 5000,
-    "previous_price": 5451,
-    "drop_percent": 3.0,
-    "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
-    "checked_at": "2026-12-13T15:41:46.351284+00:00"
-  },
-  {
-    "source": "pricerunner",
     "model": "TCL 55\" - 55A400U",
     "size": 55,
     "price": 7990,
@@ -529,14 +518,25 @@
   },
   {
     "source": "pricerunner",
-    "model": "Trendande",
+    "model": "TCL 55P8L 55-inch QD-Mini LED TV",
+    "size": null,
+    "price": 7841,
+    "all_time_low": 6990,
+    "previous_price": 7841,
+    "drop_percent": 0.0,
+    "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
+    "checked_at": "2026-12-20T00:33:40.677270+00:00"
+  },
+  {
+    "source": "pricerunner",
+    "model": "TCL 55 Inch 4K Viewable LED TV",
     "size": 55,
-    "price": 7990,
-    "all_time_low": 5144,
-    "previous_price": 5278,
-    "drop_percent": -51.4,
-    "url": "https://www.pricerunner.se/pl/2-3489602508/TV/TCL-55-55A400U-priser",
-    "checked_at": "2026-12-20T00:33:40.675113+00:00"
+    "price": 5278,
+    "all_time_low": 5000,
+    "previous_price": 5286,
+    "drop_percent": 0.2,
+    "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
+    "checked_at": "2026-12-20T07:43:22.986434+00:00"
   },
   {
     "source": "pricerunner",
@@ -547,7 +547,7 @@
     "previous_price": 5990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3331435698/TV/TCL-55A300W-priser",
-    "checked_at": "2026-12-20T00:33:40.675902+00:00"
+    "checked_at": "2026-12-20T07:43:22.989702+00:00"
   },
   {
     "source": "pricerunner",
@@ -558,17 +558,17 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3412290853/TV/TCL-55-T8C-4K-QLED-Google-TV-priser",
-    "checked_at": "2026-12-20T00:33:40.676592+00:00"
+    "checked_at": "2026-12-20T07:43:22.990635+00:00"
   },
   {
     "source": "pricerunner",
-    "model": "TCL 55P8L 55-inch QD-Mini LED TV",
+    "model": "Trendande",
     "size": null,
     "price": 7841,
-    "all_time_low": 6990,
-    "previous_price": 7841,
-    "drop_percent": 0.0,
+    "all_time_low": 5144,
+    "previous_price": 7990,
+    "drop_percent": 1.9,
     "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
-    "checked_at": "2026-12-20T00:33:40.677270+00:00"
+    "checked_at": "2026-12-20T07:43:22.991389+00:00"
   }
 ]
