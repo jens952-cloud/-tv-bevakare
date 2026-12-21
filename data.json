@@ -518,25 +518,25 @@
   },
   {
     "source": "pricerunner",
-    "model": "TCL 55P8L 55-inch QD-Mini LED TV",
+    "model": "Trendande",
     "size": null,
-    "price": 7841,
-    "all_time_low": 6990,
-    "previous_price": 7841,
+    "price": 7964,
+    "all_time_low": 5144,
+    "previous_price": 7964,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
-    "checked_at": "2026-12-20T00:33:40.677270+00:00"
+    "checked_at": "2026-12-20T23:10:21.384444+00:00"
   },
   {
     "source": "pricerunner",
     "model": "TCL 55 Inch 4K Viewable LED TV",
     "size": 55,
-    "price": 5451,
+    "price": 5286,
     "all_time_low": 5000,
-    "previous_price": 5278,
-    "drop_percent": -3.3,
+    "previous_price": 5451,
+    "drop_percent": 3.0,
     "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
-    "checked_at": "2026-12-20T23:10:21.382684+00:00"
+    "checked_at": "2026-12-21T04:33:42.335322+00:00"
   },
   {
     "source": "pricerunner",
@@ -547,7 +547,7 @@
     "previous_price": 5990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3331435698/TV/TCL-55A300W-priser",
-    "checked_at": "2026-12-20T23:10:21.383619+00:00"
+    "checked_at": "2026-12-21T04:33:42.336385+00:00"
   },
   {
     "source": "pricerunner",
@@ -558,17 +558,17 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3412290853/TV/TCL-55-T8C-4K-QLED-Google-TV-priser",
-    "checked_at": "2026-12-20T23:10:21.384088+00:00"
+    "checked_at": "2026-12-21T04:33:42.336947+00:00"
   },
   {
     "source": "pricerunner",
-    "model": "Trendande",
+    "model": "TCL 55P8L 55-inch QD-Mini LED TV",
     "size": null,
     "price": 7964,
-    "all_time_low": 5144,
-    "previous_price": 7964,
-    "drop_percent": 0.0,
+    "all_time_low": 6990,
+    "previous_price": 7841,
+    "drop_percent": -1.6,
     "url": "https://www.pricerunner.se/pl/2-3489450931/TV/TCL-55P8L-priser",
-    "checked_at": "2026-12-20T23:10:21.384444+00:00"
+    "checked_at": "2026-12-21T04:33:42.337358+00:00"
   }
 ]
