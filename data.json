@@ -518,25 +518,25 @@
   },
   {
     "source": "pricerunner",
-    "model": "Trendande",
+    "model": "TCL 55 A400 Pro 4K QD Mini-LED TV",
     "size": null,
     "price": 7990,
-    "all_time_low": 5144,
-    "previous_price": 7990,
-    "drop_percent": 0.0,
+    "all_time_low": 7490,
+    "previous_price": 8536,
+    "drop_percent": 6.4,
     "url": "https://www.pricerunner.se/pl/2-3489138046/TV/TCL-55a400-Pro-Qd-Mini-Led-Tv-priser",
-    "checked_at": "2026-12-23T01:59:26.992456+00:00"
+    "checked_at": "2026-12-23T08:40:06.398018+00:00"
   },
   {
     "source": "pricerunner",
     "model": "TCL 55 Inch 4K Viewable LED TV",
     "size": 55,
-    "price": 5279,
+    "price": 5281,
     "all_time_low": 5000,
-    "previous_price": 5281,
-    "drop_percent": 0.0,
+    "previous_price": 5279,
+    "drop_percent": -0.0,
     "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
-    "checked_at": "2026-12-23T08:40:06.394224+00:00"
+    "checked_at": "2026-12-23T17:04:47.292684+00:00"
   },
   {
     "source": "pricerunner",
@@ -547,7 +547,7 @@
     "previous_price": 5990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3331435698/TV/TCL-55A300W-priser",
-    "checked_at": "2026-12-23T08:40:06.395745+00:00"
+    "checked_at": "2026-12-23T17:04:47.294347+00:00"
   },
   {
     "source": "pricerunner",
@@ -558,17 +558,17 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3412290853/TV/TCL-55-T8C-4K-QLED-Google-TV-priser",
-    "checked_at": "2026-12-23T08:40:06.397261+00:00"
+    "checked_at": "2026-12-23T17:04:47.296018+00:00"
   },
   {
     "source": "pricerunner",
-    "model": "TCL 55 A400 Pro 4K QD Mini-LED TV",
+    "model": "Trendande",
     "size": null,
     "price": 7990,
-    "all_time_low": 7490,
-    "previous_price": 8536,
-    "drop_percent": 6.4,
+    "all_time_low": 5144,
+    "previous_price": 7990,
+    "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3489138046/TV/TCL-55a400-Pro-Qd-Mini-Led-Tv-priser",
-    "checked_at": "2026-12-23T08:40:06.398018+00:00"
+    "checked_at": "2026-12-23T17:04:47.296838+00:00"
   }
 ]
