@@ -595,6 +595,17 @@
   },
   {
     "source": "pricerunner",
+    "model": "TCL 55 Inch 4K Viewable LED TV",
+    "size": 55,
+    "price": 5490,
+    "all_time_low": 5000,
+    "previous_price": 5274,
+    "drop_percent": -4.1,
+    "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
+    "checked_at": "2027-01-01T09:26:10.845940+00:00"
+  },
+  {
+    "source": "pricerunner",
     "model": "-50%",
     "size": 55,
     "price": 8990,
@@ -602,18 +613,7 @@
     "previous_price": 8990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3540518372/TV/TCL-55-MQLED80L-4K-QLED-TV-priser",
-    "checked_at": "2027-01-01T01:15:18.523775+00:00"
-  },
-  {
-    "source": "pricerunner",
-    "model": "TCL 55 Inch 4K Viewable LED TV",
-    "size": 55,
-    "price": 5274,
-    "all_time_low": 5000,
-    "previous_price": 5269,
-    "drop_percent": -0.1,
-    "url": "https://www.pricerunner.se/pl/2-3414475753/TV/TCL-55T69C-55-Inch-4K-QLED-QLED-TV-priser",
-    "checked_at": "2027-01-01T01:15:18.525252+00:00"
+    "checked_at": "2027-01-01T09:26:10.847442+00:00"
   },
   {
     "source": "pricerunner",
@@ -624,18 +624,7 @@
     "previous_price": 9990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3523785103/TV/TCL-55-MSQLED80L-4K-Mini-LED-TV-priser",
-    "checked_at": "2027-01-01T01:15:18.526273+00:00"
-  },
-  {
-    "source": "pricerunner",
-    "model": "TCL 55\" - 55A400U",
-    "size": 55,
-    "price": 9990,
-    "all_time_low": 7990,
-    "previous_price": 7990,
-    "drop_percent": -25.0,
-    "url": "https://www.pricerunner.se/pl/2-3489602508/TV/TCL-55-55A400U-priser",
-    "checked_at": "2027-01-01T01:15:18.527329+00:00"
+    "checked_at": "2027-01-01T09:26:10.849256+00:00"
   },
   {
     "source": "pricerunner",
@@ -646,6 +635,17 @@
     "previous_price": 7990,
     "drop_percent": 0.0,
     "url": "https://www.pricerunner.se/pl/2-3489138046/TV/TCL-55a400-Pro-Qd-Mini-Led-Tv-priser",
-    "checked_at": "2027-01-01T01:15:18.528436+00:00"
+    "checked_at": "2027-01-01T09:26:10.850086+00:00"
+  },
+  {
+    "source": "pricerunner",
+    "model": "TCL 55\" - 55A400U",
+    "size": 55,
+    "price": 9990,
+    "all_time_low": 7990,
+    "previous_price": 9990,
+    "drop_percent": 0.0,
+    "url": "https://www.pricerunner.se/pl/2-3489602508/TV/TCL-55-55A400U-priser",
+    "checked_at": "2027-01-01T09:26:10.851060+00:00"
   }
 ]
